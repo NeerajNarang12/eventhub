@@ -11,9 +11,6 @@ Users browse and book events; admins publish events and watch bookings and reven
 - **Flyway** migrations, **pagination and search**, **Swagger UI** at `/swagger-ui.html`.
 
 
-## Run it
-**With Docker:** `docker compose up --build`, then open http://localhost:3000
-
 **Locally:**
 ```bash
 # backend (needs Java 17, Maven, MySQL running on 3306 with user root/root)
